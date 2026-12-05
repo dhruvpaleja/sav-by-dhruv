@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sav ad set, December: 3 videos and 10 statics</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Obviously";src:url("https://framerusercontent.com/assets/hYW4F8qtIMdMLoGX9Imgh2JDA0.woff2") format("woff2");font-weight:200 900;font-stretch:50% 200%;font-display:swap}
+:root{--paper:#F6F6F6;--blush:#F4E4E9;--ink:#1F1F1F;--slate:#7A7A7A;--soft:#4E4E4E;--gold:#C3AC45;--line:rgba(31,31,31,.08);--shadow:4px 4px 12px rgba(53,43,11,.06),10px 18px 40px rgba(53,43,11,.10)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:8px}
+.top{background:linear-gradient(180deg,var(--blush) 0%,rgba(246,246,246,0) 100%)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0}
+nav img{height:38px;display:block}
+.navr{display:flex;gap:6px;align-items:center;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.9);border-radius:16px;padding:5px;box-shadow:2px 2px 4px rgba(31,31,31,.04),inset -1px -1px 6px rgba(31,31,31,.04)}
+.navr a{text-decoration:none;font-size:15px;padding:9px 14px;border-radius:12px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#fff!important;font-weight:600;font-size:16px;padding:12px 20px;border-radius:13px;background:linear-gradient(180deg,#4A4A4A 0%,#1F1F1F 100%);box-shadow:0 6px 14px rgba(31,31,31,.18),inset 0 1px 0 rgba(255,255,255,.12);border:0;cursor:pointer;font-family:inherit}
+.btn.sm{font-size:14px;padding:9px 14px;border-radius:11px}
+.ghost{display:inline-block;font-size:14px;color:var(--soft);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(31,31,31,.25)}
+.ob{font-family:"Obviously","DM Sans",sans-serif;font-weight:550;font-stretch:82%;font-variation-settings:"wdth" 82,"wght" 550;font-feature-settings:"ss02","ss07","case";letter-spacing:-.01em;line-height:.96;background:linear-gradient(180deg,var(--ink) 45%,#6F6F6F 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:end;padding:36px 0 70px}
+h1{font-size:clamp(56px,7.6vw,112px);margin:0}
+.lede{font-size:19px;color:var(--soft);max-width:30em;margin:26px 0 30px}
+.acts{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+/* the wall */
+.wall{position:relative;height:640px}
+.wall figure{position:absolute;margin:0;border-radius:30px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.wall img,.wall video{display:block;width:100%;height:100%;object-fit:cover}
+.w1{width:300px;height:533px;left:25%;top:40px;z-index:3;border-radius:36px}
+.w2{width:230px;height:288px;left:0;top:150px;z-index:2}
+.w3{width:210px;height:263px;right:0;top:0;z-index:4}
+.w4{width:200px;height:250px;right:3%;top:330px;z-index:4}
+.w5{width:170px;height:212px;left:8%;top:470px;z-index:1;opacity:.95}
+.snd{position:absolute;left:14px;bottom:14px;z-index:5;font:600 13px "DM Sans";border:0;border-radius:10px;padding:8px 12px;background:rgba(255,255,255,.92);color:var(--ink);cursor:pointer}
+section{padding:90px 0 0}
+h2{font-size:clamp(40px,4.6vw,64px);margin:0 0 14px}
+.intro{color:var(--soft);max-width:36em;margin:0 0 38px}
+/* videos */
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:start}
+.vid .frame{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);background:#000}
+.vid video{display:block;width:100%}
+.vid h3,.st h3{font-size:19px;margin:18px 0 4px;font-weight:600}
+.vid p,.st p{margin:0 0 10px;color:var(--soft);font-size:15px}
+.dl{display:flex;gap:16px;flex-wrap:wrap}
+/* statics */
+.sts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+.st .frame{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5;background:#fff}
+.st .frame img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .25s}
+.sizes{display:inline-flex;background:#ECECEC;border-radius:11px;padding:3px;margin-top:4px}
+.sizes button{border:0;background:transparent;font:500 13px "DM Sans";padding:6px 10px;border-radius:8px;color:var(--soft);cursor:pointer}
+.sizes button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(31,31,31,.08)}
+.st.story .frame{aspect-ratio:9/16}
+/* copy */
+.copy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.cset{background:#fff;border-radius:26px;padding:28px 30px;box-shadow:4px 4px 12px rgba(53,43,11,.06)}
+.cset h3{font-size:22px;margin:0 0 14px;font-weight:600}
+.cset ol{margin:0 0 16px;padding-left:20px;color:var(--ink)}
+.cset li{margin:0 0 8px}
+.heads{display:flex;flex-wrap:wrap;gap:8px}
+.heads span{background:var(--paper);border-radius:10px;padding:6px 11px;font-size:14px;font-weight:500}
+.cset .lab{font-size:14px;color:var(--slate);margin:0 0 8px}
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center}
+.why img{width:100%;border-radius:24px;box-shadow:var(--shadow);display:block;background:#fff}
+.why p{color:var(--soft);margin:0 0 16px}
+.why b{color:var(--ink)}
+/* test */
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:24px;overflow:hidden;box-shadow:4px 4px 12px rgba(53,43,11,.06);font-size:15.5px}
+th,td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--slate);font-size:14px}
+tr:last-child td{border-bottom:0}
+.end{margin:100px 0 0;padding:60px;border-radius:36px;background:linear-gradient(160deg,#fff 0%,var(--blush) 100%);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px;align-items:end;box-shadow:var(--shadow)}
+.end h2{margin:0}
+.end p{color:var(--soft);margin:0 0 20px}
+.goldline{display:block;width:56px;height:4px;border-radius:4px;background:var(--gold);margin:0 0 22px}
+footer{padding:50px 0 40px;color:var(--slate);font-size:13px}
+@media(max-width:1060px){.hero{grid-template-columns:1fr}.wall{height:600px;max-width:640px}.sts{grid-template-columns:repeat(3,minmax(0,1fr))}.why,.end{grid-template-columns:1fr}}
+@media(max-width:720px){.wrap{padding:0 20px}.navr a:not(.btn){display:none}.wall{height:470px}.w1{width:220px;height:391px;left:26%}.w2{width:150px;height:188px;top:120px}.w3{width:140px;height:175px}.w4{width:130px;height:163px;top:300px}.w5{display:none}.vids{grid-template-columns:1fr;max-width:360px}.sts{grid-template-columns:repeat(2,minmax(0,1fr))}.copy{grid-template-columns:1fr}.end{padding:32px}table{font-size:14px}th,td{padding:12px}.hide-m{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="top"><div class="wrap">
+<nav><img src="sav-logo.png" alt="Sav"><div class="navr"><a href="#videos">Videos</a><a href="#statics">Statics</a><a href="#copy">Copy</a><a class="btn sm" href="sav-ad-set.zip" download>Download all</a></div></nav>
+<div class="hero">
+<div>
+<h1 class="ob">Your next<br>ad set,<br>finished.</h1>
+<p class="lede">Three videos and ten statics in Meta sizes for Sav, built from your own App Store screens and offers on sav.money. Every one carries the disclaimer your 21 November ad was missing.</p>
+<div class="acts"><a class="btn" href="sav-ad-set.zip" download>Download the set (20 MB)</a><a class="ghost" href="#why">Why this set</a></div>
+</div>
+<div class="wall" aria-label="The ad set">
+<figure class="w1"><video id="hv" src="ads/sav-ugc-expat-story-1080x1920.mp4" poster="ads/posters/sav-ugc-expat-story-1080x1920.jpg" autoplay muted loop playsinline></video><button class="snd" data-v="hv">Sound on</button></figure>
+<figure class="w2"><img src="ads/sav-cashback-feed-1080x1350.jpg" alt="Static ad: 5% back on every spend"></figure>
+<figure class="w3"><img src="ads/sav-gold-feed-1080x1350.jpg" alt="Static ad: Gold, by the gram"></figure>
+<figure class="w4"><img src="ads/sav-lazy-cash-feed-1080x1350.jpg" alt="Static ad: Your salary is sitting idle"></figure>
+<figure class="w5"><img src="ads/sav-stocks-feed-1080x1350.jpg" alt="Static ad: 10,000+ stocks, $1 a trade"></figure>
+</div>
+</div>
+</div></div>
+
+<div class="wrap">
+<section id="videos">
+<h2 class="ob">Three videos</h2>
+<p class="intro">A UGC story from an expat in Dubai, the same cut reframed for feed, and a motion cut of your own App Store screens with a soft music bed.</p>
+<div class="vids">
+<div class="vid"><div class="frame"><video id="v1" src="ads/sav-ugc-expat-story-1080x1920.mp4" poster="ads/posters/sav-ugc-expat-story-1080x1920.jpg" controls muted playsinline preload="none"></video></div><h3>Expat UGC, Stories and Reels</h3><p>19 s, 1080×1920. Captions burned in, disclaimer from the offer onward.</p><div class="dl"><a class="ghost" href="ads/sav-ugc-expat-story-1080x1920.mp4" download>Download MP4</a></div></div>
+<div class="vid"><div class="frame"><video id="v2" src="ads/sav-ugc-expat-feed-1080x1350.mp4" poster="ads/posters/sav-ugc-expat-feed-1080x1350.jpg" controls muted playsinline preload="none"></video></div><h3>Expat UGC, feed</h3><p>19 s, 1080×1350, reframed on her face so the captions clear the feed UI.</p><div class="dl"><a class="ghost" href="ads/sav-ugc-expat-feed-1080x1350.mp4" download>Download MP4</a></div></div>
+<div class="vid"><div class="frame"><video id="v3" src="ads/sav-product-motion-story-1080x1920.mp4" poster="ads/posters/sav-product-motion-story-1080x1920.jpg" controls muted playsinline preload="none"></video></div><h3>Product motion, Stories</h3><p>11 s, 1080×1920. Card, lazy cash, stocks, gold, then the end card.</p><div class="dl"><a class="ghost" href="ads/sav-product-motion-story-1080x1920.mp4" download>Download MP4</a></div></div>
+</div>
+</section>
+
+<section id="statics">
+<h2 class="ob">Ten statics</h2>
+<p class="intro">Five messages, each in feed (4:5) and Stories (9:16). Switch the size under any ad to preview it.</p>
+<div class="sts">
+<div class="st" data-k="cashback"><div class="frame"><img src="ads/sav-cashback-feed-1080x1350.jpg" alt="Sav static: 5% back on every spend"></div><h3>Cashback</h3><div class="sizes"><button aria-pressed="true" data-s="feed">Feed</button><button aria-pressed="false" data-s="story">Stories</button></div></div>
+<div class="st" data-k="lazy-cash"><div class="frame"><img src="ads/sav-lazy-cash-feed-1080x1350.jpg" alt="Sav static: Your salary is sitting idle"></div><h3>Lazy cash</h3><div class="sizes"><button aria-pressed="true" data-s="feed">Feed</button><button aria-pressed="false" data-s="story">Stories</button></div></div>
+<div class="st" data-k="stocks"><div class="frame"><img src="ads/sav-stocks-feed-1080x1350.jpg" alt="Sav static: 10,000+ stocks, $1 a trade"></div><h3>Stocks</h3><div class="sizes"><button aria-pressed="true" data-s="feed">Feed</button><button aria-pressed="false" data-s="story">Stories</button></div></div>
+<div class="st" data-k="gold"><div class="frame"><img src="ads/sav-gold-feed-1080x1350.jpg" alt="Sav static: Gold, by the gram"></div><h3>Gold</h3><div class="sizes"><button aria-pressed="true" data-s="feed">Feed</button><button aria-pressed="false" data-s="story">Stories</button></div></div>
+<div class="st" data-k="humans"><div class="frame"><img src="ads/sav-humans-feed-1080x1350.jpg" alt="Sav static: Real humans, not bots"></div><h3>Support</h3><div class="sizes"><button aria-pressed="true" data-s="feed">Feed</button><button aria-pressed="false" data-s="story">Stories</button></div></div>
+</div>
+</section>
+
+<section id="copy">
+<h2 class="ob">Copy for Ads Manager</h2>
+<p class="intro">Three primary texts and three headlines per message, all from claims already on sav.money or your App Store page.</p>
+<div class="copy">
+<div class="cset"><h3>Expat UGC video</h3><p class="lab">Primary text</p><ol><li>Moved to the UAE and your salary just sits in the bank? Sav gives you 5% cashback on your card and gold in the same app.</li><li>Cashback on every spend, gold by the gram and US stocks. One app, built in the UAE.</li><li>"Then a friend showed me Sav." Get your Sav Card free in under 2 minutes.</li></ol><p class="lab">Headlines</p><div class="heads"><span>5% back. Gold. One app.</span><span>Your money, in motion</span><span>Get Sav free</span></div></div>
+<div class="cset"><h3>Cashback</h3><p class="lab">Primary text</p><ol><li>Your card should pay you back. 5% cashback on everything you spend, at home and abroad, up to AED 500 a month.</li><li>Spend in Dubai or in Paris and earn 5% back either way. Get your Sav Card free in under 2 minutes.</li><li>Most cards give you points. Sav gives you 5% cash back, up to AED 500 every month.</li></ol><p class="lab">Headlines</p><div class="heads"><span>5% back on every spend</span><span>Get your Sav Card free</span><span>Cashback abroad too</span></div></div>
+<div class="cset"><h3>Lazy cash</h3><p class="lab">Primary text</p><ol><li>Your salary lands, then it just sits. Sav scans your UAE bank accounts for idle cash and puts it to work.</li><li>Every dirham counts. Connect your accounts and see how much cash is sitting idle right now.</li><li>All your UAE bank accounts in one place. Track, analyse and put idle cash to work.</li></ol><p class="lab">Headlines</p><div class="heads"><span>Find your lazy cash</span><span>All your accounts, one app</span><span>Make your salary work</span></div></div>
+<div class="cset"><h3>Stocks</h3><p class="lab">Primary text</p><ol><li>Trade 10,000+ stocks and ETFs from the UAE. Open your account free and trade for $1.</li><li>Start investing with no hidden charges. $1 a trade, right next to your card.</li><li>Sharia-compliant options, banking and AI stocks, ETFs. One app, $1 a trade.</li></ol><p class="lab">Headlines</p><div class="heads"><span>10,000+ stocks. $1 a trade.</span><span>Invest from the UAE</span><span>No hidden charges</span></div></div>
+<div class="cset"><h3>Gold</h3><p class="lab">Primary text</p><ol><li>Buy physical and digital gold and silver instantly, in the same app as your card and your stocks.</li><li>Gold by the gram, from your phone. Investment-grade gold and silver in Sav.</li><li>Skip the souk. Buy gold in seconds with Sav.</li></ol><p class="lab">Headlines</p><div class="heads"><span>Gold, by the gram</span><span>Investment-grade gold &amp; silver</span><span>Buy gold in Sav</span></div></div>
+<div class="cset"><h3>Support</h3><p class="lab">Primary text</p><ol><li>Money questions deserve a person. Sav's support team answers 6 days a week.</li><li>Regulated by the DFSA, with real humans on chat. That's Sav.</li><li>Chat with humans, not bots. Get personal support from experienced agents.</li></ol><p class="lab">Headlines</p><div class="heads"><span>Real humans. Not bots.</span><span>Regulated by the DFSA</span><span>Support 6 days a week</span></div></div>
+</div>
+</section>
+
+<section id="why">
+<div class="why">
+<img src="before-ads.jpg" alt="Meta Ad Library on 6 December 2026: Sav's only UAE ad, 21 November, under 100 impressions, flagged for a missing required disclaimer">
+<div>
+<h2 class="ob">Why this set</h2>
+<p>Search the UAE Ad Library for sav.money and there is one ad. It ran on 21 November, spent under AED 100, reached under 100 people and now shows <b>"This ad ran without a required disclaimer"</b>.</p>
+<p>Financial products need that line, so every creative here has it built in: cashback terms on the card ads, capital-at-risk on stocks and lazy cash, price movement on gold.</p>
+<p>Two smaller things on the way: sav.money still says "over 60,000 users" while your September funding news says 100,000+, and the UAE App Store page shows 3.7 stars from 218 ratings, the first thing someone sees after tapping an ad.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="ob">Two weeks, one winner</h2>
+<p class="intro">A small budget split evenly, so you know which message installs before scaling into Saudi Arabia.</p>
+<table>
+<tr><th>Ad</th><th>Audience</th><th class="hide-m">Question it answers</th><th>Judge on</th></tr>
+<tr><td>Expat UGC (story + feed)</td><td>Expats 24–40 in Dubai and Abu Dhabi</td><td class="hide-m">Does a person telling the story beat product shots?</td><td>Cost per install</td></tr>
+<tr><td>Product motion</td><td>Same audience</td><td class="hide-m">Does showing the app beat showing a person?</td><td>Cost per install</td></tr>
+<tr><td>Cashback</td><td>Card spenders, frequent travellers</td><td class="hide-m">Is cashback the strongest reason to install?</td><td>Cost per card signup</td></tr>
+<tr><td>Lazy cash</td><td>New arrivals, salaried 25–35</td><td class="hide-m">Does the pain line beat the offer line?</td><td>Cost per linked account</td></tr>
+<tr><td>Stocks</td><td>Investing and US-markets interests</td><td class="hide-m">Is $1 trading a hook on its own?</td><td>Cost per funded account</td></tr>
+<tr><td>Gold</td><td>Gold, jewellery and savings interests</td><td class="hide-m">Is gold the GCC hook for KSA?</td><td>Cost per first gold buy</td></tr>
+</table>
+</section>
+
+<div class="end">
+<div><span class="goldline"></span><h2 class="ob">Fresh ads every week, English and Arabic</h2></div>
+<div><p>I run Meta and Google ads, have 2 years editing short-form video, and work with UGC creators who can film for expat and Saudi audiences. I'd launch this test, read it, and keep shipping new creatives into whatever wins.</p><a class="btn" href="mailto:dhruvpaleja19@gmail.com?subject=Sav%20ad%20set">Talk to Dhruv</a> <a class="ghost" href="https://dhruvpaleja.vercel.app" style="margin-left:14px">dhruvpaleja.vercel.app</a></div>
+</div>
+<footer>Unsolicited concept by Dhruv Paleja, not affiliated with Sav. The UGC video is AI-generated with Google Flow and shows an actor, not a Sav customer. App screens and offers are Sav's own, from the App Store and sav.money; Ad Library and App Store figures as shown on 6 December 2026.</footer>
+</div>
+<script>
+document.querySelectorAll('.snd').forEach(b=>b.onclick=()=>{const v=document.getElementById(b.dataset.v);v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}b.textContent=v.muted?'Sound on':'Sound off'});
+document.querySelectorAll('.st').forEach(st=>st.querySelectorAll('.sizes button').forEach(btn=>btn.onclick=()=>{
+  const s=btn.dataset.s;st.querySelectorAll('.sizes button').forEach(x=>x.setAttribute('aria-pressed',x===btn));
+  st.classList.toggle('story',s==='story');st.querySelector('img').src=`ads/sav-${st.dataset.k}-${s}-1080x${s==='story'?1920:1350}.jpg`;}));
+</script>
+</body></html>
